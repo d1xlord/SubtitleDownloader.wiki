@@ -1,4 +1,6 @@
 For running this you need to have JRE/JDK installed in your pc.
++ [Oracle JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
++ [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 **To download SubtitleDownloader.jar go to:**
 
