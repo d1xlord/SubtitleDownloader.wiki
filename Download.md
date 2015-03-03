@@ -5,7 +5,7 @@ For running this, you need to have JRE/JDK installed on your PC.
 
 ***
 
-### To download SubtitleDownloader.jar, select link from below
+**To download SubtitleDownloader.jar, select link from below**
 
 **Latest Version**
 * [SubtitleDownloader_v0.2](https://s3-ap-southeast-1.amazonaws.com/github-projects/SubtitleDownloader/v0.2/SubtitleDownloader.jar)
